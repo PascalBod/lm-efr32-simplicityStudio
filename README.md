@@ -4,8 +4,8 @@ This short tutorial describes a way to make a virtual machine (VM) configured fo
 
 Versions are:
 * Linux Mint 22.3 MATE
-==> * Simplicity Studio 6.1
-==> * Simplicity SDK Suite v2026.6.0
+* Simplicity Studio 6.2.4
+* Simplicity SDK Suite v2026.6.2
 
 # Prerequisites
 
@@ -28,7 +28,7 @@ The first step is to create the Linux VM. For this, adhere to [this guide](https
 
 ## Installation of Simplicity Studio
 
-Install the Linux Simplicity Studio Installer in the VM according to [these instructions](https://docs.silabs.com/ssv6ug/latest/install-ssv6/install-simplicity-studio#linux-installation). At the time of writing, the Installer version is v1.2.2.
+Install the Linux Simplicity Studio Installer in the VM according to [these instructions](https://docs.silabs.com/ssv6ug/latest/install-ssv6/install-simplicity-studio#linux-installation). At the time of writing, the Installer version is v1.2.3-109.
 
 > [!Note]
 > The Installer can be downloaded from the [*GETTING STARTED* tab](https://www.silabs.com/software-and-tools/simplicity-studio?tab=getting-started).
@@ -40,14 +40,14 @@ The installation creates a desktop shortcut, named `Simplicity Studio.desktop`.
 Add the following two lines to the file:
 ```
 Categories=Development;Programming;
-Icon=/home/developer/.silabs/slt/installs/archive/v6-base-v6.2.0-282/SimplicityStudio-6/icon.xpm
+Icon=<iconFilePath>/icon.xpm
 ```
 
 > [!Note]
 > You can add the lines with the **Accessories > Text Editor** application.
 
 > [!Note]
-> For the icon file path, use the value of the `Path` variable defined in the desktop shortcut file.
+> For the icon file path, replace `<iconFilePath>` by the value of the `Path` variable (defined in the desktop shortcut file).
 
 Move the file into the `/home/developer/.local/share/applications` directory.
 
@@ -58,20 +58,20 @@ You can close the Simplicity Installer window.
 
 ## Installation of Visual Studio Code
 
-Once Simplicity Studio is installed, install Visual Studio Code (VS Code): download the `.deb` package from [this page](https://code.visualstudio.com/download) and install it. At the time of writing, the version is v1.127.0.
+Once Simplicity Studio is installed, install Visual Studio Code (VS Code): download the `.deb` package from [this page](https://code.visualstudio.com/download) and install it. At the time of writing, the version is v1.149.0.
 
-Start VS Code (from Mint menu: **Programming > Visual Studio Code**). Close the **Welcome to VS Code** window. Close the **CHAT** side bar.
+Start VS Code (from Mint menu: **Programming > Visual Studio Code**). If asked by VS Code, do not sign in to GitHub. Close the **Welcome to VS Code** window. Close the **CHAT** side bar if there is one.
 
-Install the Simplicity Studio VS Code Extension, according to [these instructions](https://docs.silabs.com/ss-vscode/latest/ss-vscode-getting-started-overview/#install-the-simplicity-studio-vs-code-extension). The extension version is 2.1.86 at the time of writing.
+Install the Simplicity Studio VS Code Extension, according to [these instructions](https://docs.silabs.com/ss-vscode/latest/ss-vscode-getting-started-overview/installation-and-configuration). The extension version is 2.1.86 at the time of writing.
 
-When requested for restarting, restart.
+If the connection indicator (see the instructions) is red, click it. This will start Simplicity Studio.
 
 With the Software Manager (in main menu), install *clangd*.
 
 # EFR32xG24 Dev Kit connection
 
 Install the SEGGER J-Link package:
-1. Download it from [SEGGER website](https://www.segger.com/downloads/jlink/) - select the Linux 64-bit DEB Installer. At the time of writing, the version is V9.56.
+1. Download it from [SEGGER website](https://www.segger.com/downloads/jlink/) - select the Linux 64-bit DEB Installer. At the time of writing, the version is V10.10.
 2. Install the package (double click on it from the window manager).
 
 Connect the board to the VM:
