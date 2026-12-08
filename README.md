@@ -101,7 +101,7 @@ Create a project for building a sample application which makes the red LED blink
 
 Click the **Open in VS Code** button.
 
-In VS Code window, accept to trust the authors of the files. Then, close VS Code and restart it. This will create a workspace, required to build and flash the application.
+In VS Code window, close the **Chat** pane.
 
 Click the **blink_baremetal** project under the untitled workspace:
 
