@@ -58,15 +58,20 @@ You can close the Simplicity Installer window.
 
 ## Installation of Visual Studio Code
 
-Once Simplicity Studio is installed, install Visual Studio Code (VS Code): download the `.deb` package from [this page](https://code.visualstudio.com/download) and install it. At the time of writing, the version is v1.149.0.
+Once Simplicity Studio is installed, install Visual Studio Code (VS Code): download the `.deb` package from [this page](https://code.visualstudio.com/download) and install it. At the time of writing, the version is v1.150.0.
 
-Start VS Code (from Mint menu: **Programming > Visual Studio Code**). If asked by VS Code, do not sign in to GitHub. Close the **Welcome to VS Code** window. Close the **CHAT** side bar if there is one.
+Start VS Code (from Mint menu: **Programming > Visual Studio Code**). Do not sign in to GitHub, close the **CHAT** pane if there is one.
 
-Install the Simplicity Studio VS Code Extension, according to [these instructions](https://docs.silabs.com/ss-vscode/latest/ss-vscode-getting-started-overview/installation-and-configuration). The extension version is 2.1.86 at the time of writing.
+## Installation of Visual Studio Code extension
+
+Install the Simplicity Studio VS Code Extension, according to [these instructions](https://docs.silabs.com/ss-vscode/latest/ss-vscode-getting-started-overview/installation-and-configuration). The extension version is 2.3.10 at the time of writing.
 
 If the connection indicator (see the instructions) is red, click it. This will start Simplicity Studio.
 
-With the Software Manager (in main menu), install *clangd*.
+When VS Code displays the message *The 'cland' language server was not found on your PATH. Would you like to download and install clangd 23.1.0?*, click the **Install** button.
+
+> [!Note]
+> This message may disappear before you click the button. If this is the case, go on with the installation. The message will be displayed again when you create and edit a project.
 
 # EFR32xG24 Dev Kit connection
 
