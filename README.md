@@ -106,7 +106,9 @@ Create a project for building a sample application which makes the red LED blink
 
 Click the **Open in VS Code** button.
 
-In VS Code window, close the **Chat** pane.
+In VS Code window:
+* A message about Restricted Mode may be displayed at the top of the window. If this is the case, click the **Manage** word, and then click the **Trust** button. Close the **Workspace Trust** window.
+* Close the **Chat** pane.
 
 Click the **blink_baremetal** project under the untitled workspace:
 
